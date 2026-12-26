@@ -322,8 +322,8 @@ Figure~\ref{fig:lifting_sign} illustrates the forward and inverse architecture o
   \draw[-{Stealth[length=2.2mm]}, thick, oiBlack!80] (split) -- (pred);
   \draw[-{Stealth[length=2.2mm]}, thick, oiBlack!80] (pred) -- (sign);
 
-  \node[lbl, anchor=west] at (-1.0, -0.85) {Inverse Pass (Zero Rounding Error)};
-  \node[box, fill=oiBluishGreen!16] (rec_sign) {Reconstruct\\$\tilde{d}_k = \sigma_k |d_k|$};
+  \node[lbl, anchor=west] at (-1.0, -1.25) {Inverse Pass (Zero Rounding Error)};
+  \node[box, fill=oiBluishGreen!16] (rec_sign) at (0, -2.1) {Reconstruct\\$\tilde{d}_k = \sigma_k |d_k|$};
   \node[box, fill=oiBluishGreen!16, right=of rec_sign] (inv_upd) {Inv. Update\\$s_k^{(0)}$};
   \node[box, fill=oiBluishGreen!16, right=of inv_upd] (inv_pred) {Inv. Predict\\$d_k^{(0)}$};
   \node[box, fill=oiSkyBlue!18, right=of inv_pred] (out) {Exact Output\\$\tilde{x} = x$};
