@@ -548,13 +548,13 @@ Inclusive Sensory Control & \texttt{wavelet\_flash\_guard} & WCAG 2.3.1 guard ($
 
 In particular, \texttt{scattering\_phase\_q2} retains a 2-bit quadrant index alongside the wavelet magnitude to distinguish ascending from descending transients without storing full complex phase. The simplicial Hodge-scattering operator \texttt{hodge\_edge\_curl\_energy} extends wavelet filtering from Euclidean grids to edges of simplicial complexes~\cite{hammond2011,shuman2013,barbarossa2020,zou2020}, capturing rotational circulation energy. Finally, \texttt{wavelet\_flash\_guard} enforces the WCAG 2.3.1 luminance-transition safety bound ($\Delta L \le 0.10$) directly inside the streaming wavelet update, protecting photosensitive users without relying on post-hoc heuristics.
 
-\section{Interdisciplinary Bridges, $SO(2)$ Equivariance, and Lean~4 Mechanization}\label{sec:bridges}
+\section{Domain Bridges, $SO(2)$ Equivariance, and Lean~4}\label{sec:bridges}
 Four domain bridges connect the core scattering library to real-world embedded workloads with $\mathcal{O}(1)$ per-sample complexity and zero dynamic allocation:
 \begin{enumerate}
-  \item \textbf{\texttt{acoustic\_privacy}:} Extracts coarse time-frequency scattering descriptors on-device while discarding fine-grained phase information that could reconstruct intelligible speech~\cite{lostanlen2021}.
-  \item \textbf{\texttt{frugal\_bioacoustics}:} Performs low-power spectral modulation detection for field sensors without cloud offloading or heavy neural inference.
-  \item \textbf{\texttt{hard\_rt\_rhythm}:} Tracks rhythmic onset envelopes using bounded fixed-latency Haar cascades suitable for real-time audio callbacks.
-  \item \textbf{\texttt{archival\_compression}:} Uses signed integer CDF 5/3 lifting (Theorem~\ref{thm:reversibility}) for lossless, deterministic storage of raw acoustic and scientific measurements.
+  \item \textbf{Acoustic privacy:} Extracts coarse time-frequency scattering descriptors on-device while discarding fine-grained phase information that could reconstruct intelligible speech~\cite{lostanlen2021}.
+  \item \textbf{Bioacoustic monitoring:} Performs low-power spectral modulation detection for field sensors without cloud offloading or heavy neural inference.
+  \item \textbf{Real-time rhythm tracking:} Tracks rhythmic onset envelopes using bounded fixed-latency Haar cascades suitable for real-time audio callbacks.
+  \item \textbf{Lossless archival compression:} Uses signed integer CDF 5/3 lifting (Theorem~\ref{thm:reversibility}) for lossless, deterministic storage of raw acoustic and scientific measurements.
 \end{enumerate}
 
 Beyond these four bridges, we incorporate three cross-cutting extensions:
