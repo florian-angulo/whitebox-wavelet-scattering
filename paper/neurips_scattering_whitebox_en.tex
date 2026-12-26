@@ -106,8 +106,8 @@ Figure~\ref{fig:neurips_arch} contrasts this conventional pipeline with the prop
   \draw[-{Stealth[length=2.2mm]}, thick, oiBluishGreen!90!black] (s2.south) -- ++(0,-0.25) -| ([xshift=0.4cm]head.south);
 
   % Bottom row: Opaque CNN baseline
-  \node[lbl, anchor=west] at (-1.1, -2.1) {(b) Standard 1D CNN Baseline (learned filters, uncertified Lipschitz bound)};
-  \node[box, fill=oiOrange!14] (cx) {Signal\\$x \in \mathbb{R}^N$};
+  \node[lbl, anchor=west] at (-1.1, -2.45) {(b) Standard 1D CNN Baseline (learned filters, uncertified Lipschitz bound)};
+  \node[box, fill=oiOrange!14] (cx) at (0, -3.3) {Signal\\$x \in \mathbb{R}^N$};
   \node[box, fill=oiVermilion!14, right=of cx] (c1) {Conv1D + ReLU\\(Learned $K_1$)};
   \node[box, fill=oiVermilion!14, right=of c1] (c2) {Conv1D + Pool\\(Learned $K_2$)};
   \node[box, fill=oiOrange!22, right=of c2] (chead) {Dense Head\\$f_\theta(x)$};
